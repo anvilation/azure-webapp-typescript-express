@@ -68,7 +68,7 @@ logger.stream = {
 
 const app = createExpressServer({
   cors: useProd,
-  development: useProd,
+  development: !useProd,
   errorOverridingMap: {
     ForbiddenError: {
       message: 'Access is denied'
