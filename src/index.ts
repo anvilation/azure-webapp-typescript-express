@@ -13,7 +13,7 @@ const loglevel = process.env.LOGLEVEL || 'info';
 const port = process.env.PORT || 3000;
 const jwtKey = process.env.JWTKEY || 'complexKey';
 const logDir = process.env.LOGDIR || './log';
-const environment = process.env.ENV || 'development'
+const environment = process.env.ENV || 'development';
 const useProd = environment === 'production' ? true : false;
 
 // Logging Setup
